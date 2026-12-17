@@ -1,0 +1,128 @@
+/* hero section container */
+.hero {
+    min-height: 540px;
+    padding: 64px 5%;
+
+    display: flex;
+    align-items: center;
+
+    background-image: /* combined gradient */ 
+    linear-gradient(90deg, var(--background) 0%, rgba(11, 16, 38, 0.5) 50%, transparent 100%), /* rgba() values are set midnight background color w/ 50% opaque*/
+    radial-gradient(ellipse at right, rgba(139, 92, 246, 0.3), transparent 70%), 
+    url("../assets/space_movie.jpg");
+
+    background-size: cover; /* fills the entire container while preserve the image proportions */
+    background-position: center; /* centers the background image */
+    background-repeat: no-repeat; /* prevents the image from repeating like tiles */
+}
+
+
+
+.hero-content {
+    max-width: 600px;
+}
+
+/* featured movie label */
+.hero-label {
+    display: inline-block; /* allows label to have padding while only occupying the necessary width */
+
+    padding: 8px 16px;
+    margin-bottom: 20px;
+
+    background: rgba(139, 92, 246, 0.15);
+    color: #c4b5fd;
+
+    border: 1px solid rgba(139, 92, 246, 0.3); /* first three values is color, last value is transparency */
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px; /* controls spacing between letters */
+    text-transform: uppercase; /* display the text in uppercase */
+}
+
+/* movie title */
+.hero-title {
+    font-size: clamp(32px, 8vw, 90px); /* allows the font size to scale automatically according to browser width, while remain within specified range, 40px is min size, 6vw is preferred size of 6% viewport width, 80px is max size */
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: var(--secondary);
+}
+
+/* movie info */
+.hero-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* movie description */
+.hero-description {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.7;
+
+    max-width: 500px;
+    margin-bottom: 32px;
+}
+
+/* action button container */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* shared button styling */
+.btn-primary, .btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 24px;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+/* primary button */
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+}
+
+.btn-primary:hover {
+    background: #7c3aed;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+    transform: translateY(-5px) scale(105%); /* when users hover over the button, it moves upwards(Y-axis) by 3px */
+    /* scale(105%) can also be written as scale(1.05) */
+}
+
+/* alt button */
+.btn-secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--primary);
+}
+
+.btn-secondary:hover {
+    background: rgba(139, 92, 246, 0.15);
+    transform: translateY(-3px);
+}
+
+
+
+
