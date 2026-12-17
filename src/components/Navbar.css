@@ -1,0 +1,96 @@
+/* navigation for bar container */
+.navbar {
+    display: flex;
+    align-items: center; /* vertically aligns elements in the horizontal layout */
+    justify-content: space-between; /* we want to ensure all elements inside are spread out, other value contain "start", "center", "end" */
+    gap: 24px; /* add space between elements */
+
+    padding: 20px 5%;
+
+    background: rgba(11, 16, 38, 0.85);
+    backdrop-filter: blur(15px); /* creates futuristic frosted-glass effect when content is behind navbar */
+    border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+/* brand logo */
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--text);
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-logo svg {
+    color: var(--secondary);
+}
+
+.logo-accent {
+    color: var(--primary);
+}
+
+/* navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease; /* makes visual changes smooth instead of instant */
+}
+
+.nav-links a:hover, .nav-links a.active { /* hover: applies styling when cursor hover an element */
+    color: var(--primary);
+}
+
+/* navigation action buttons */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: transparent;
+    color: var(--text);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.icon-button hover {
+    color: var(--primary);
+    background: rgba(139, 92, 246, 0.1);
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+}
+
+/* basic responsive layout */
+@media (max-width: 850px) { /* @media changes the layout depending on the screen width */
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
